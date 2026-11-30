@@ -131,11 +131,10 @@ These methods use additional stereo observations to guide monocular depth priors
 
 ### 🏷️ Architectural Revision & Fine-tuning
 
+- [Zhang2026] The Midas Touch for Metric Depth: Interpretable Metricization for Generalizable Depth Perception in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2610.16749)
 - [Hong2026] StarryGazer: Leveraging Monocular Depth Estimation Models for Domain-Agnostic Single Depth Image Completion in *Signal, Image and Video Processing*, 2026. [\[paper\]](https://doi.org/10.1007/s11760-026-05523-y) [\[preprint\]](https://arxiv.org/abs/2512.13147)
 - [Ma2026] MetricAnything: Scaling Metric Depth Pretraining with Noisy Heterogeneous Sources in *ECCV*, 2026. [\[paper\]](https://arxiv.org/abs/2601.22054) [\[code\]](https://github.com/metric-anything/metric-anything)
 - [Lyu2026] DidSee: Diffusion-Based Depth Completion for Material-Agnostic Robotic Perception and Manipulation in *IEEE TCSVT*, 2026. [\[paper\]](https://ieeexplore.ieee.org/document/11688125) [\[preprint\]](https://arxiv.org/abs/2506.21034) [\[project\]](https://wenzhoulyu.github.io/DidSee/index.html)
-- [Yan2026] Zero-Shot Depth Completion with Vision-Language Model in *CVPR*, 2026. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Zero-Shot_Depth_Completion_with_Vision-Language_Model_CVPR_2026_paper.html)
-- [Tan2026] Masked Depth Modeling for Spatial Perception in *ECCV*, 2026. [\[paper\]](https://arxiv.org/abs/2601.17895) [\[code\]](https://github.com/robbyant/lingbot-depth)
 - [Gregorek2026] Need for Speed: Zero-Shot Depth Completion with Single-Step Diffusion in *CVPR Workshops (NTIRE)*, 2026. [\[paper\]](https://arxiv.org/abs/2603.10584) [\[code\]](https://github.com/dtu-pas/marigold-ssd)
 - [Zhou2026] Any to Full: Prompting Depth Anything for Depth Completion in One Stage in *ECCV*, 2026. [\[paper\]](https://arxiv.org/abs/2603.05711) [\[code\]](https://github.com/zhiyuandaily/Any2Full)
 - [Cho2026] OASIS-DC: Generalizable Depth Completion via Output-level Alignment of Sparse-Integrated Monocular Pseudo Depth in *ICRA*, 2026. [\[paper\]](https://arxiv.org/abs/2602.01268) [\[code\]](https://github.com/jhcho-53/OASIS-DC)
@@ -152,6 +151,7 @@ MetricAnything (Ma et al., ECCV 2026), listed under [Discriminative Model](#disc
 
 ### 🏷️ Knowledge Distillation
 
+- [Chai2026] Learning Structural Consistency and Monocular Priors for Progressive Depth Completion in *Neurocomputing*, 2026. [\[paper\]](https://doi.org/10.1016/j.neucom.2026.134414)
 - [Wang2026] AURORA-KITTI: Any-Weather Depth Completion and Denoising in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2603.14701)
 - [Kim2025] All-day Depth Completion via Thermal-LiDAR Fusion in *arXiv*, 2025. [\[paper\]](https://arxiv.org/abs/2504.02356)
 - [Yang2025] HFD-Teacher: High-Frequency Depth Distillation from Depth Foundation Models for Enhanced Depth Completion in *ICCV*, 2025. [\[paper\]](https://openaccess.thecvf.com/content/ICCV2025/papers/Yang_HFD-Teacher_High-Frequency_Depth_Distillation_from_Depth_Foundation_Models_for_Enhanced_ICCV_2025_paper.pdf)
@@ -160,7 +160,6 @@ MetricAnything (Ma et al., ECCV 2026), listed under [Discriminative Model](#disc
 
 ### 🏷️ Test-time Adaptation
 
-- [Zhang2026] The Midas Touch for Metric Depth: Interpretable Metricization for Generalizable Depth Perception in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2610.16749)
 - [Ma2026] The Midas Touch for Metric Depth in *CVPR*, 2026. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_The_Midas_Touch_for_Metric_Depth_CVPR_2026_paper.html) [\[code\]](https://github.com/HenryMaxixi/MTD)
 - [Dorer2026] AnchorD: Metric Grounding of Monocular Depth Using Factor Graphs in *IROS*, 2026. [\[paper\]](https://arxiv.org/abs/2605.02667)
 - [Halperin2026] FounRef: Robust, Structure-Preserving, and Fast Metric Refinement of Frozen Monocular Foundation Priors with Sparse Anchors in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2609.29224)
@@ -177,7 +176,13 @@ MetricAnything (Ma et al., ECCV 2026), listed under [Discriminative Model](#disc
 ## ✨ Related Generalizable Depth Completion Baselines
 
 These methods are included for comparison and are not categorized as adaptations of depth foundation models.
+
+- [Tang2026] Gaussian Belief Propagation Network for Depth Completion in *ECCV*, 2026. [\[paper\]](https://arxiv.org/abs/2601.21291) [\[code\]](https://github.com/kakaxi314/GBPN)
+- [Park2026] ORCaS: Unsupervised Depth Completion via Occluded Region Completion as Supervision in *ICLR*, 2026. [\[paper\]](https://openreview.net/pdf/c38fab5a4a7c5b5ba065153b2ac63d03a5249ed1.pdf) [\[project\]](https://github.com/seobbro/ORCaS)
 - [Kim2026] Dense Metric Depth Completion from Sparse Direct Time-of-Flight Sensors in *CVPR*, 2026. [\[paper\]](https://arxiv.org/abs/2608.04737) [\[code\]](https://github.com/KAIST-VCLAB/dToF-DMDC)
+- [Yan2025] Completion as Enhancement: A Degradation-Aware Selective Image Guided Network for Depth Completion in *CVPR*, 2025. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2025/html/Yan_Completion_as_Enhancement_A_Degradation-Aware_Selective_Image_Guided_Network_for_CVPR_2025_paper.html)
+- [Wang2025] Learning Inverse Laplacian Pyramid for Progressive Depth Completion in *arXiv*, 2025. [\[paper\]](https://arxiv.org/abs/2502.07289)
+- [Rim2025] ProtoDepth: Unsupervised Continual Depth Completion with Prototypes in *CVPR*, 2025. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2025/html/Rim_ProtoDepth_Unsupervised_Continual_Depth_Completion_with_Prototypes_CVPR_2025_paper.html) [\[code\]](https://github.com/patrickqrim/ProtoDepth)
 - [Zuo2025] OMNI-DC: Highly Robust Depth Completion with Multiresolution Depth Integration in *ICCV*, 2025. [\[paper\]](https://arxiv.org/abs/2411.19278) [\[code\]](https://github.com/princeton-vl/OMNI-DC)
 - [Wang2025] Scale Propagation Network for Generalizable Depth Completion in *IEEE TPAMI*, 2025. [\[paper\]](https://doi.org/10.1109/TPAMI.2024.3513440) [\[code\]](https://github.com/Wang-xjtu/SPNet)
 
