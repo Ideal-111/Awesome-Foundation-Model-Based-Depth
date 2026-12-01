@@ -173,10 +173,11 @@ MetricAnything (Ma et al., ECCV 2026), listed under [Discriminative Model](#disc
 - [Lee2025] Zero-shot Depth Completion via Test-time Alignment with Affine-invariant Depth Prior in *AAAI*, 2025. [\[paper\]](https://arxiv.org/abs/2502.06338) [\[code\]](https://github.com/kaist-ami/Zero-Shot-Depth-Completion)
 - [Gregorek2025] SteeredMarigold: Steering Diffusion Towards Depth Completion of Largely Incomplete Depth Maps in *ICRA*, 2025. [\[paper\]](https://arxiv.org/abs/2409.10202) [\[code\]](https://github.com/DTU-PAS/steered-marigold)
 
-## ✨ Related Generalizable Depth Completion Baselines
+## ✨ Related Depth Completion Baselines
 
 These methods are included for comparison and are not categorized as adaptations of depth foundation models.
 
+- [Chen2026] ToFormer: Towards Large-scale Scenario Depth Completion for Lightweight ToF Camera in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2603.20669)
 - [Tang2026] Gaussian Belief Propagation Network for Depth Completion in *ECCV*, 2026. [\[paper\]](https://arxiv.org/abs/2601.21291) [\[code\]](https://github.com/kakaxi314/GBPN)
 - [Park2026] ORCaS: Unsupervised Depth Completion via Occluded Region Completion as Supervision in *ICLR*, 2026. [\[paper\]](https://openreview.net/pdf/c38fab5a4a7c5b5ba065153b2ac63d03a5249ed1.pdf) [\[project\]](https://github.com/seobbro/ORCaS)
 - [Kim2026] Dense Metric Depth Completion from Sparse Direct Time-of-Flight Sensors in *CVPR*, 2026. [\[paper\]](https://arxiv.org/abs/2608.04737) [\[code\]](https://github.com/KAIST-VCLAB/dToF-DMDC)
@@ -188,6 +189,7 @@ These methods are included for comparison and are not categorized as adaptations
 
 ## 📊 Datasets
 
+- **LASER-ToF**: [Chen2026] ToFormer: Towards Large-scale Scenario Depth Completion for Lightweight ToF Camera in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2603.20669)
 - **Hypersim**: [Roberts2021] Hypersim: A Photorealistic Synthetic Dataset for Holistic Indoor Scene Understanding in *ICCV*, 2021. [\[paper\]](https://openaccess.thecvf.com/content/ICCV2021/papers/Roberts_Hypersim_A_Photorealistic_Synthetic_Dataset_for_Holistic_Indoor_Scene_Understanding_ICCV_2021_paper.pdf) [\[download\]](https://github.com/apple/ml-hypersim)
 - **VOID**: [Wong2020] Unsupervised depth completion from visual inertial odometry in *IEEE RA-L*, 2020. [\[paper\]](https://ieeexplore.ieee.org/document/8972600) [\[download\]](https://github.com/alexklwong/void-dataset)
 - **DDAD**: [Guizilini2020] 3D Packing for Self-Supervised Monocular Depth Estimation in *CVPR*, 2020. [\[paper\]](https://openaccess.thecvf.com/content_CVPR_2020/papers/Guizilini_3D_Packing_for_Self-Supervised_Monocular_Depth_Estimation_CVPR_2020_paper.pdf) [\[download\]](https://github.com/TRI-ML/DDAD)
