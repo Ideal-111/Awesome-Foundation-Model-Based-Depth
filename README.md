@@ -98,8 +98,6 @@ Includes diffusion/flow-based depth prediction and deterministic adaptations of 
 
 ### 🏷️ MLLM / VLM-based Methods
 
-Methods that adapt multimodal large language models (MLLMs) or vision-language models (VLMs) for monocular depth estimation, including per-pixel depth queries and dense depth prediction. This subsection groups methods by model family rather than prediction paradigm.
-
 - [Cai2026] DepthLM: Metric Depth From Vision Language Models in *ICLR*, 2026. [\[paper\]](https://arxiv.org/abs/2509.25413) [\[code\]](https://github.com/facebookresearch/DepthLM_Official)
 - [Yu2026] Unlocking Dense Metric Depth Estimation in VLMs in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2605.15876) [\[project\]](https://depthvlm.github.io/)
 
@@ -169,11 +167,11 @@ MetricAnything (Ma et al., ECCV 2026), listed under [Discriminative Model](#disc
 
 ### 🏷️ Test-time Adaptation
 
-- [Ma2026] The Midas Touch for Metric Depth in *CVPR*, 2026. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_The_Midas_Touch_for_Metric_Depth_CVPR_2026_paper.html) [\[code\]](https://github.com/HenryMaxixi/MTD)
-- [Dorer2026] AnchorD: Metric Grounding of Monocular Depth Using Factor Graphs in *IROS*, 2026. [\[paper\]](https://arxiv.org/abs/2605.02667)
-- [Halperin2026] FounRef: Robust, Structure-Preserving, and Fast Metric Refinement of Frozen Monocular Foundation Priors with Sparse Anchors in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2609.29224)
 - [Zhang2026] Boosting Metric Depth Completion via Training-Free Adaptive Response Geometry in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2609.36168)
+- [Halperin2026] FounRef: Robust, Structure-Preserving, and Fast Metric Refinement of Frozen Monocular Foundation Priors with Sparse Anchors in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2609.29224)
 - [Vodianyk2026] HIFI-DC: High-fidelity detail-preserving depth completion in *Image and Vision Computing*, 2026. [\[paper\]](https://doi.org/10.1016/j.imavis.2026.106024) [\[code\]](https://github.com/bohdanvodianyk/hifi-dc)
+- [Dorer2026] AnchorD: Metric Grounding of Monocular Depth Using Factor Graphs in *IROS*, 2026. [\[paper\]](https://arxiv.org/abs/2605.02667)
+- [Ma2026] The Midas Touch for Metric Depth in *CVPR*, 2026. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_The_Midas_Touch_for_Metric_Depth_CVPR_2026_paper.html) [\[code\]](https://github.com/HenryMaxixi/MTD)
 - [Ke2026] Depth Completion as Parameter-Efficient Test-Time Adaptation in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2602.14751) [\[code\]](https://github.com/nv-dvl/capa)
 - [Seo2026] StreamTTO: Efficient Online Test-Time Optimization for Video Depth Completion in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2603.01765v5) [\[code\]](https://github.com/Wonjun-Lee1009/Efficient-TTO-Depth-Completion)
 - [Seo2026] Efficient Test-Time Optimization for Depth Completion via Low-Rank Decoder Adaptation in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2603.01765v1) [\[code\]](https://github.com/Wonjun-Lee1009/Efficient-TTO-Depth-Completion)
