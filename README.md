@@ -24,13 +24,15 @@ Taxonomy
   ├──Parameter-Efficient Test-Time Tuning
 ```
 
+An additional **MLLM / VLM-based Methods** subsection groups depth completion papers by foundation model family; this grouping can overlap with the adaptation strategies above.
+
 ## 💪 How to Contribute
 
 We will continue to update this list with the latest resources. If you find any missed resources (paper/code) or errors, please **feel free to open an issue**.
 
 ## ✨ Monocular Depth Estimation
 
-The collection includes depth foundation models, methods that adapt pretrained models, and earlier context papers. Video, panoramic, and stereo-guided methods are listed in dedicated subsections.
+The collection includes depth foundation models, methods that adapt pretrained models, and earlier context papers. MLLM / VLM-based, video, panoramic, and stereo-guided methods are listed in dedicated subsections.
 
 <a id="discriminative-model"></a>
 
@@ -93,6 +95,13 @@ Includes diffusion/flow-based depth prediction and deterministic adaptations of 
 - [He2025] Distill Any Depth: Distillation Creates a Stronger Monocular Depth Estimator in *arXiv*, 2025. [\[paper\]](https://arxiv.org/abs/2502.19204) [\[code\]](https://github.com/Westlake-AGI-Lab/Distill-Any-Depth)
 - [Pham2025] SharpDepth: Sharpening Metric Depth Predictions Using Diffusion Distillation in *CVPR*, 2025. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2025/papers/Pham_SharpDepth_Sharpening_Metric_Depth_Predictions_Using_Diffusion_Distillation_CVPR_2025_paper.pdf) [\[code\]](https://github.com/Qualcomm-AI-research/SharpDepth)
 - [Zhang2024] BetterDepth: Plug-and-Play Diffusion Refiner for Zero-Shot Monocular Depth Estimation in *NeurIPS*, 2024. [\[paper\]](https://arxiv.org/abs/2407.17952)
+
+### 🏷️ MLLM / VLM-based Methods
+
+Methods that adapt multimodal large language models (MLLMs) or vision-language models (VLMs) for monocular depth estimation, including per-pixel depth queries and dense depth prediction. This subsection groups methods by model family rather than prediction paradigm.
+
+- [Cai2026] DepthLM: Metric Depth From Vision Language Models in *ICLR*, 2026. [\[paper\]](https://arxiv.org/abs/2509.25413) [\[code\]](https://github.com/facebookresearch/DepthLM_Official)
+- [Yu2026] Unlocking Dense Metric Depth Estimation in VLMs in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2605.15876) [\[project\]](https://depthvlm.github.io/)
 
 ### 🏷️ Video Depth Estimation
 
@@ -172,6 +181,10 @@ MetricAnything (Ma et al., ECCV 2026), listed under [Discriminative Model](#disc
 - [Viola2025] Marigold-DC: Zero-Shot Monocular Depth Completion with Guided Diffusion in *ICCV*, 2025. [\[paper\]](https://arxiv.org/abs/2412.13389) [\[code\]](https://github.com/prs-eth/Marigold-DC)
 - [Lee2025] Zero-shot Depth Completion via Test-time Alignment with Affine-invariant Depth Prior in *AAAI*, 2025. [\[paper\]](https://arxiv.org/abs/2502.06338) [\[code\]](https://github.com/kaist-ami/Zero-Shot-Depth-Completion)
 - [Gregorek2025] SteeredMarigold: Steering Diffusion Towards Depth Completion of Largely Incomplete Depth Maps in *ICRA*, 2025. [\[paper\]](https://arxiv.org/abs/2409.10202) [\[code\]](https://github.com/DTU-PAS/steered-marigold)
+
+### 🏷️ MLLM / VLM-based Methods
+
+- [Yan2026] Zero-Shot Depth Completion with Vision-Language Model in *CVPR*, 2026. [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Zero-Shot_Depth_Completion_with_Vision-Language_Model_CVPR_2026_paper.html)
 
 ## ✨ Related Depth Completion Baselines
 
