@@ -208,8 +208,8 @@ These methods are included for comparison and are not categorized as adaptations
 
 - [Liu2026] Monocular Depth Estimation from a Single Image: Progress and Opportunities in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2609.01172)
 - [Xu2026] Towards Depth Foundation Models: Recent Trends in Vision-Based Depth Estimation in *Computational Visual Media*, 2026. [\[paper\]](https://doi.org/10.26599/CVM.2025.9450517)
-- [Dong2025] A Survey on Self-Supervised Monocular Depth Estimation Based on Deep Neural Networks in *IEEE TNNLS*, 2025. [\[paper\]](https://doi.org/10.1109/TNNLS.2025.3552598)
 - [Yao2025] Monocular Depth Estimation in the Foundation Model Era: A Survey in *TechRxiv*, 2025. [\[paper\]](https://www.techrxiv.org/users/996121/articles/1356831-monocular-depth-estimation-in-the-foundation-model-era-a-survey)
+- [Dong2025] A Survey on Self-Supervised Monocular Depth Estimation Based on Deep Neural Networks in *IEEE TNNLS*, 2025. [\[paper\]](https://doi.org/10.1109/TNNLS.2025.3552598)
 - [Rajapaksha2024] Deep Learning-based Depth Estimation Methods from Monocular Image and Videos: A Comprehensive Survey in *ACM Computing Surveys*, 2024. [\[paper\]](https://doi.org/10.1145/3677327)
 - [Xie2024] Recent Advances in Conventional and Deep Learning-Based Depth Completion: A Survey in *IEEE TNNLS*, 2024. [\[paper\]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9875218)
 - [Arampatzakis2024] Monocular Depth Estimation: A Thorough Review in *IEEE TPAMI*, 2024. [\[paper\]](https://ieeexplore.ieee.org/document/10313067)
