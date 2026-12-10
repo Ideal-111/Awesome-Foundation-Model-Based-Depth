@@ -160,22 +160,18 @@ MetricAnything is also listed under monocular depth estimation: [Discriminative 
 
 - [Ke2026] **CAPA** — Depth Completion as Parameter-Efficient Test-Time Adaptation in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2602.14751) [\[code\]](https://github.com/nv-dvl/capa)
 - [Seo2026] **LRDA** — Efficient Test-Time Optimization for Depth Completion via Low-Rank Decoder Adaptation in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2603.01765v1) [\[code\]](https://github.com/Wonjun-Lee1009/Efficient-TTO-Depth-Completion)
-- [Seo2026] **StreamTTO** — StreamTTO: Efficient Online Test-Time Optimization for Video Depth Completion in *arXiv*, 2026. [\[paper\]](https://arxiv.org/abs/2603.01765v5) [\[code\]](https://github.com/Wonjun-Lee1009/Efficient-TTO-Depth-Completion)
 - [Jeong2025] **TestPromptDC** — Test-Time Prompt Tuning for Zero-Shot Depth Completion in *ICCV*, 2025. [\[paper\]](https://openaccess.thecvf.com/content/ICCV2025/papers/Jeong_Test-Time_Prompt_Tuning_for_Zero-Shot_Depth_Completion_ICCV_2025_paper.pdf) [\[code\]](https://github.com/JinhwiPark/TestPromptDC)
-
-LRDA and StreamTTO are listed as the earlier and later versions of the same arXiv record, respectively; StreamTTO extends the scope to online video depth completion.
 
 #### Generative Model
 
 ##### Training-time · Conditional generation
 
 - [Gregorek2026] **Marigold-SSD** — Need for Speed: Zero-Shot Depth Completion with Single-Step Diffusion in *CVPR Workshops (NTIRE)*, 2026. [\[paper\]](https://arxiv.org/abs/2603.10584) [\[code\]](https://github.com/dtu-pas/marigold-ssd)
-- [Lyu2026] **DidSee** — DidSee: Diffusion-Based Depth Completion for Material-Agnostic Robotic Perception and Manipulation in *IEEE TCSVT*, 2026. [\[paper\]](https://ieeexplore.ieee.org/document/11688125) [\[preprint\]](https://arxiv.org/abs/2506.21034) [\[project\]](https://wenzhoulyu.github.io/DidSee/index.html)
 - [Liu2024] **DepthLab** — DepthLab: From Partial to Complete in *arXiv*, 2024. [\[paper\]](https://arxiv.org/abs/2412.18153) [\[code\]](https://github.com/ant-research/DepthLab)
 
 ##### Test-time · Guided generation
 
-- [Vodianyk2026] **HiFi-DC** — HIFI-DC: High-fidelity detail-preserving depth completion in *Image and Vision Computing*, 2026. [\[paper\]](https://doi.org/10.1016/j.imavis.2026.106024) [\[code\]](https://github.com/bohdanvodianyk/hifi-dc)
+- [Vodianyk2026] **HIFI-DC** — HIFI-DC: High-fidelity detail-preserving depth completion in *Image and Vision Computing*, 2026. [\[paper\]](https://doi.org/10.1016/j.imavis.2026.106024) [\[code\]](https://github.com/bohdanvodianyk/hifi-dc)
 - [Lee2025] **Zero-DC** — Zero-shot Depth Completion via Test-time Alignment with Affine-invariant Depth Prior in *AAAI*, 2025. [\[paper\]](https://arxiv.org/abs/2502.06338) [\[code\]](https://github.com/kaist-ami/Zero-Shot-Depth-Completion)
 - [Gregorek2025] **SteeredMarigold** — SteeredMarigold: Steering Diffusion Towards Depth Completion of Largely Incomplete Depth Maps in *ICRA*, 2025. [\[paper\]](https://arxiv.org/abs/2409.10202) [\[code\]](https://github.com/DTU-PAS/steered-marigold)
 - [Viola2025] **Marigold-DC** — Marigold-DC: Zero-Shot Monocular Depth Completion with Guided Diffusion in *ICCV*, 2025. [\[paper\]](https://arxiv.org/abs/2412.13389) [\[code\]](https://github.com/prs-eth/Marigold-DC)
