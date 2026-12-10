@@ -1,0 +1,508 @@
+{
+  "checked_on": "2026-12-11",
+  "policy": {
+    "order": "newest first within each existing category",
+    "precedence": [
+      "formal publication date of the cited version",
+      "documented conference/issue/cited-year fallback",
+      "first posting date for entries explicitly listed as preprints"
+    ],
+    "date_precision": "YYYY-MM-DD, YYYY-MM, or YYYY; missing components are not asserted as dates.",
+    "ties": "Retain existing order.",
+    "scope": "Visible README bibliography entries; hidden commented-out sections are unchanged.",
+    "limitations": "Conference dates are explicit fallbacks, not verified proceedings release dates. Secondary-source journal dates are labeled. Cited years are preserved even when first-online years differ. Crossref returned HTTP 429 during the proceedings lookup, so unverified conference entries retain explicitly labeled date fallbacks."
+  },
+  "conference_fallbacks": {
+    "ICLR 2026": {
+      "date": "2026-04-23",
+      "basis": "conference_date_fallback",
+      "source": "https://iclr.cc/Conferences/2026/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ICLR 2025": {
+      "date": "2025-04-24",
+      "basis": "conference_date_fallback",
+      "source": "https://iclr.cc/Conferences/2025/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ECCV 2026": {
+      "date": "2026-09-08",
+      "basis": "conference_date_fallback",
+      "source": "https://eccv.ecva.net/Conferences/2026",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ECCV 2024": {
+      "date": "2024-09-29",
+      "basis": "conference_date_fallback",
+      "source": "https://eccv.ecva.net/Conferences/2024/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ICCV 2025": {
+      "date": "2025-10-19",
+      "basis": "conference_date_fallback",
+      "source": "https://iccv.thecvf.com/Conferences/2025/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ICCV 2023": {
+      "date": "2023-10-02",
+      "basis": "conference_date_fallback",
+      "source": "https://iccv2023.thecvf.com/",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ICCV 2021": {
+      "date": "2021-10-11",
+      "basis": "conference_date_fallback",
+      "source": "https://iccv2021.thecvf.com/overview",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "CVPR 2026": {
+      "date": "2026-06-03",
+      "basis": "conference_date_fallback",
+      "source": "https://cvpr.thecvf.com/Conferences/2026/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "CVPR 2025": {
+      "date": "2025-06-11",
+      "basis": "conference_date_fallback",
+      "source": "https://cvpr.thecvf.com/Conferences/2025/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "CVPR 2024": {
+      "date": "2024-06-17",
+      "basis": "conference_date_fallback",
+      "source": "https://cvpr.thecvf.com/Conferences/2024/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "CVPR Workshops (NTIRE) 2026": {
+      "date": "2026-06-03",
+      "basis": "conference_date_fallback",
+      "source": "https://cvpr.thecvf.com/Conferences/2026/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "CVPR 2020": {
+      "date": "2020-06-14",
+      "basis": "conference_date_fallback",
+      "source": "https://cvpr2020.thecvf.com/home",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "CVPR 2017": {
+      "date": "2017-07-21",
+      "basis": "conference_date_fallback",
+      "source": "https://cvpr2017.thecvf.com/",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "NeurIPS 2026": {
+      "date": "2026-12",
+      "basis": "conference_date_fallback",
+      "source": "https://neurips.cc/Conferences/2026/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "NeurIPS 2025": {
+      "date": "2025-12-02",
+      "basis": "conference_date_fallback",
+      "source": "https://neurips.cc/Conferences/2025/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "NeurIPS 2024": {
+      "date": "2024-12-10",
+      "basis": "conference_date_fallback",
+      "source": "https://neurips.cc/Conferences/2024/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "NeurIPS 2023": {
+      "date": "2023-12-10",
+      "basis": "conference_date_fallback",
+      "source": "https://neurips.cc/Conferences/2023/Dates",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ACM MM 2025": {
+      "date": "2025-10-27",
+      "basis": "conference_date_fallback",
+      "source": "https://acmmm2025.org/important-dates/",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ACM MM 2024": {
+      "date": "2024-10-28",
+      "basis": "conference_date_fallback",
+      "source": "https://records.sigmm.org/2026/05/14/overview-of-open-dataset-sessions-and-benchmarking-competitions-in-2023-2025-part-5-acm-mm-2023-2024-2025/",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "IROS 2026": {
+      "date": "2026-09-27",
+      "basis": "conference_date_fallback",
+      "source": "https://www.rsj.or.jp/event/international/iros",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ICRA 2026": {
+      "date": "2026-06-01",
+      "basis": "conference_date_fallback",
+      "source": "https://2026.ieee-icra.org/",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "ICRA 2025": {
+      "date": "2025-05-19",
+      "basis": "conference_date_fallback",
+      "source": "https://www.ieee-ras.org/cfp-icra-2025-in-atlanta-georgia-usa/",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "WACV 2025": {
+      "date": "2025-02-28",
+      "basis": "conference_date_fallback",
+      "source": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/wacv_2025_program_11.pdf",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    },
+    "3DV 2017": {
+      "date": "2017-10-10",
+      "basis": "conference_date_fallback",
+      "source": "https://ieeexplore.ieee.org/abstract/document/8374622",
+      "note": "Conference date used because a separate proceedings publication date was not verified."
+    }
+  },
+  "paper_dates": {
+    "https://arxiv.org/abs/2507.02546": {
+      "title": "MoGe-2: Accurate Monocular Geometry with Metric Scale and Sharp Details",
+      "date": "2025-07-03",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2507.02546"
+    },
+    "https://arxiv.org/abs/2302.12288": {
+      "title": "ZoeDepth: Zero-shot Transfer by Combining Relative and Metric Depth",
+      "date": "2023-02-23",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2302.12288"
+    },
+    "https://arxiv.org/abs/2002.00569": {
+      "title": "DiverseDepth: Affine-invariant Depth Prediction Using Diverse Data",
+      "date": "2020-02-03",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2002.00569"
+    },
+    "https://arxiv.org/pdf/2512.01030": {
+      "title": "Lotus-2: Advancing Geometric Dense Prediction with Powerful Image Generative Model",
+      "date": "2025-11-30",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2512.01030"
+    },
+    "https://arxiv.org/pdf/2302.14816": {
+      "title": "Monocular Depth Estimation using Diffusion Models",
+      "date": "2023-02-28",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2302.14816"
+    },
+    "https://arxiv.org/abs/2502.19204": {
+      "title": "Distill Any Depth: Distillation Creates a Stronger Monocular Depth Estimator",
+      "date": "2025-02-26",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2502.19204"
+    },
+    "https://arxiv.org/abs/2605.15876": {
+      "title": "Unlocking Dense Metric Depth Estimation in VLMs",
+      "date": "2026-05-15",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2605.15876"
+    },
+    "https://arxiv.org/abs/2602.14751": {
+      "title": "Depth Completion as Parameter-Efficient Test-Time Adaptation",
+      "date": "2026-02-16",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2602.14751"
+    },
+    "https://arxiv.org/abs/2603.01765v1": {
+      "title": "Efficient Test-Time Optimization for Depth Completion via Low-Rank Decoder Adaptation",
+      "date": "2026-03-02",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2603.01765v1"
+    },
+    "https://arxiv.org/abs/2412.18153": {
+      "title": "DepthLab: From Partial to Complete",
+      "date": "2024-12-24",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2412.18153"
+    },
+    "https://arxiv.org/abs/2603.14701": {
+      "title": "AURORA-KITTI: Any-Weather Depth Completion and Denoising in the Wild",
+      "date": "2026-03-16",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2603.14701"
+    },
+    "https://arxiv.org/abs/2504.02356": {
+      "title": "All-day Depth Completion via Thermal-LiDAR Fusion",
+      "date": "2025-04-03",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2504.02356"
+    },
+    "https://arxiv.org/abs/2609.29224": {
+      "title": "FounRef: Robust, Structure-Preserving, and Fast Metric Refinement of Frozen Monocular Foundation Priors with Sparse Anchors",
+      "date": "2026-09-24",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2609.29224"
+    },
+    "https://arxiv.org/abs/2609.36168": {
+      "title": "Boosting Metric Depth Completion via Training-Free Adaptive Response Geometry",
+      "date": "2026-09-28",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2609.36168"
+    },
+    "https://arxiv.org/abs/2610.16749": {
+      "title": "The Midas Touch for Metric Depth: Interpretable Metricization for Generalizable Depth Perception",
+      "date": "2026-10-12",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2610.16749"
+    },
+    "https://arxiv.org/abs/2603.20669": {
+      "title": "ToFormer: Towards Large-scale Scenario Depth Completion for Lightweight ToF Camera",
+      "date": "2026-03-21",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2603.20669"
+    },
+    "https://arxiv.org/abs/2502.07289": {
+      "title": "Learning Inverse Laplacian Pyramid for Progressive Depth Completion",
+      "date": "2025-02-11",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2502.07289"
+    },
+    "https://arxiv.org/abs/2001.10773": {
+      "title": "Virtual KITTI 2",
+      "date": "2020-01-29",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2001.10773"
+    },
+    "https://arxiv.org/abs/1908.00463": {
+      "title": "DIODE: A Dense Indoor and Outdoor DEpth Dataset",
+      "date": "2019-08-01",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/1908.00463"
+    },
+    "https://arxiv.org/abs/2609.01172": {
+      "title": "Monocular Depth Estimation from a Single Image: Progress and Opportunities",
+      "date": "2026-09-01",
+      "basis": "preprint_first_posted",
+      "source": "https://arxiv.org/abs/2609.01172"
+    },
+    "https://arxiv.org/pdf/2502.20110": {
+      "title": "UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler",
+      "date": "2025-11-03",
+      "basis": "journal_first_online",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11224609/authors"
+    },
+    "https://ieeexplore.ieee.org/document/9178977": {
+      "title": "Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-shot Cross-dataset Transfer",
+      "date": "2020-08-27",
+      "basis": "journal_first_online",
+      "source": "https://xplorestaging.ieee.org/document/9178977/media"
+    },
+    "https://arxiv.org/abs/2505.09358": {
+      "title": "Marigold: Affordable Adaptation of Diffusion-Based Image Generators for Image Analysis",
+      "date": "2025-07-21",
+      "basis": "journal_first_online",
+      "source": "https://ieeexplore.ieee.org/document/11086366/"
+    },
+    "https://arxiv.org/abs/2311.07198": {
+      "title": "MonoDiffusion: Self-Supervised Monocular Depth Estimation Using Diffusion Model",
+      "date": "2024-12-02",
+      "basis": "journal_first_online",
+      "source": "https://ieeexplore.ieee.org/document/10772032/"
+    },
+    "https://doi.org/10.1007/s11760-026-05523-y": {
+      "title": "StarryGazer: Leveraging Monocular Depth Estimation Models for Domain-Agnostic Single Depth Image Completion",
+      "date": "2026-08-25",
+      "basis": "journal_first_online",
+      "source": "https://api.crossref.org/works/10.1007/s11760-026-05523-y"
+    },
+    "https://doi.org/10.1109/TPAMI.2024.3513440": {
+      "title": "Scale Propagation Network for Generalizable Depth Completion",
+      "date": "2024-12-09",
+      "basis": "journal_first_online",
+      "source": "https://ieeexplore.ieee.org/abstract/document/10786388/"
+    },
+    "https://ieeexplore.ieee.org/document/8972600": {
+      "title": "Unsupervised depth completion from visual inertial odometry",
+      "date": "2020-01-28",
+      "basis": "journal_first_online",
+      "source": "https://doi.org/10.1109/LRA.2020.2969938"
+    },
+    "https://doi.org/10.26599/CVM.2025.9450517": {
+      "title": "Towards Depth Foundation Models: Recent Trends in Vision-Based Depth Estimation",
+      "date": "2026-03-20",
+      "basis": "journal_first_online",
+      "source": "https://www.sciopen.com/article/10.26599/CVM.2025.9450517"
+    },
+    "https://doi.org/10.1109/TNNLS.2025.3552598": {
+      "title": "A Survey on Self-Supervised Monocular Depth Estimation Based on Deep Neural Networks",
+      "date": "2025-04-01",
+      "basis": "journal_first_online",
+      "source": "https://xplorestaging.ieee.org/document/10947242/"
+    },
+    "https://doi.org/10.1145/3677327": {
+      "title": "Deep Learning-based Depth Estimation Methods from Monocular Image and Videos: A Comprehensive Survey",
+      "date": "2024-10-03",
+      "basis": "journal_first_online",
+      "source": "https://api.crossref.org/works/10.1145/3677327"
+    },
+    "https://ieeexplore.ieee.org/document/10313067": {
+      "title": "Monocular Depth Estimation: A Thorough Review",
+      "date": "2023-11-08",
+      "basis": "journal_first_online",
+      "source": "https://xplorestaging.ieee.org/document/10313067"
+    },
+    "https://ieeexplore.ieee.org/document/9984942": {
+      "title": "Deep Depth Completion From Extremely Sparse Data: A Survey",
+      "date": "2022-12-14",
+      "basis": "journal_first_online",
+      "source": "https://ieeexplore.ieee.org/abstract/document/9984942"
+    },
+    "https://www.mdpi.com/1424-8220/22/18/6969": {
+      "title": "A Comprehensive Survey of Depth Completion Approaches",
+      "date": "2022-09-14",
+      "basis": "journal_first_online",
+      "source": "https://api.crossref.org/works/10.3390/s22186969"
+    },
+    "https://arxiv.org/abs/2404.15506": {
+      "title": "Metric3Dv2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation",
+      "date": "2024-08-16",
+      "basis": "journal_online_secondary_source",
+      "source": "https://sciprofiles.com/profile/author/L2F0dlFWNjFvRHVoQ0NvUWVTMlRlYkhZdHdBWUFBTGZqOWdwTHU0dTc0ST0%3D",
+      "note": "Publication date reported by a secondary bibliographic source; publisher early-online date could not be directly verified."
+    },
+    "https://doi.org/10.1109/TCSVT.2026.3681436": {
+      "title": "DepthMaster: Taming Diffusion Models for Monocular Depth Estimation",
+      "date": "2026-04-06",
+      "basis": "journal_online_secondary_source",
+      "source": "https://www.minicod.com/papers/depthmaster-taming-diffusion-models-for-monocular-depth-estimation-3802a63f",
+      "note": "Publication date reported by a secondary bibliographic source; publisher early-online date could not be directly verified."
+    },
+    "https://doi.org/10.1016/j.imavis.2026.106024": {
+      "title": "HIFI-DC: High-fidelity detail-preserving depth completion",
+      "date": "2026-06-20",
+      "basis": "journal_online_secondary_source",
+      "source": "https://www.canyam.com/article/hifi-dc-high-fidelity-detail-preserving-depth-completion/65716937",
+      "note": "Publication date reported by a secondary bibliographic source; publisher early-online date could not be directly verified."
+    },
+    "https://ieeexplore.ieee.org/document/11688125": {
+      "title": "DidSee: Diffusion-Based Depth Completion for Material-Agnostic Robotic Perception and Manipulation",
+      "date": "2026-09-11",
+      "basis": "journal_online_secondary_source",
+      "source": "https://www.booksci.cn/literature/149591432.htm",
+      "note": "Publication date reported by a secondary bibliographic source; publisher early-online date could not be directly verified."
+    },
+    "https://doi.org/10.1016/j.neucom.2026.134414": {
+      "title": "Learning Structural Consistency and Monocular Priors for Progressive Depth Completion",
+      "date": "2026-07-01",
+      "basis": "journal_online_secondary_source",
+      "source": "https://www.scilit.com/scholars/019f2878af747282b78e2142db9ae4a8",
+      "note": "Publication date reported by a secondary bibliographic source; publisher early-online date could not be directly verified."
+    },
+    "https://arxiv.org/abs/2508.04984": {
+      "title": "Propagating Sparse Depth via Depth Foundation Model for Out-of-Distribution Depth Completion",
+      "date": "2025-08",
+      "basis": "journal_online_secondary_source",
+      "source": "https://www.researchgate.net/publication/394489623_Propagating_Sparse_Depth_via_Depth_Foundation_Model_for_Out-of-Distribution_Depth_Completion",
+      "note": "Publication date reported by a secondary bibliographic source; publisher early-online date could not be directly verified. Only month precision was verified."
+    },
+    "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9875218": {
+      "title": "Recent Advances in Conventional and Deep Learning-Based Depth Completion: A Survey",
+      "date": "2022-09-02",
+      "basis": "journal_online_secondary_source",
+      "source": "https://www.scilit.com/publications/67ac72702144e5b387144b3cf4f05c46",
+      "note": "Publication date reported by a secondary bibliographic source; publisher early-online date could not be directly verified."
+    },
+    "https://doi.org/10.52396/JUSTC-2023-0061": {
+      "title": "Toward 3D scene reconstruction from locally scale-aligned monocular video depth",
+      "date": "2024-04",
+      "basis": "journal_issue_date_fallback",
+      "source": "https://just.ustc.edu.cn/article/2024/4",
+      "note": "First-online date could not be verified; using the journal issue month."
+    },
+    "https://www.techrxiv.org/users/996121/articles/1356831-monocular-depth-estimation-in-the-foundation-model-era-a-survey": {
+      "title": "Monocular Depth Estimation in the Foundation Model Era: A Survey",
+      "date": "2025-11-11",
+      "basis": "preprint_first_posted",
+      "source": "https://api.crossref.org/works/10.36227/techrxiv.176287942.28438576/v1"
+    },
+    "https://arxiv.org/abs/2403.13788": {
+      "title": "DepthFM: Fast Monocular Depth Estimation with Flow Matching",
+      "date": "2025-04-11",
+      "basis": "proceedings_publication",
+      "source": "https://api.crossref.org/works/10.1609/aaai.v39i3.32330"
+    },
+    "https://arxiv.org/abs/2502.06338": {
+      "title": "Zero-shot Depth Completion via Test-time Alignment with Affine-invariant Depth Prior",
+      "date": "2025-04-11",
+      "basis": "proceedings_publication",
+      "source": "https://api.crossref.org/works/10.1609/aaai.v39i4.32405"
+    },
+    "https://arxiv.org/abs/2601.22054": {
+      "title": "MetricAnything: Scaling Metric Depth Pretraining with Noisy Heterogeneous Sources",
+      "date": "2026-09-12",
+      "basis": "proceedings_publication",
+      "source": "https://api.crossref.org/works/10.1007/978-3-032-37016-7_16"
+    },
+    "https://arxiv.org/abs/2503.16591": {
+      "title": "UniK3D: Universal Camera Monocular 3D Estimation",
+      "date": "2025-06-10",
+      "basis": "proceedings_publication",
+      "source": "https://api.crossref.org/works/10.1109/cvpr52734.2025.00104"
+    },
+    "https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_Neural_Video_Depth_Stabilizer_ICCV_2023_paper.pdf": {
+      "title": "Neural Video Depth Stabilizer",
+      "date": "2023-10-01",
+      "basis": "proceedings_publication",
+      "source": "https://api.crossref.org/works/10.1109/iccv51070.2023.00868"
+    },
+    "https://arxiv.org/abs/2412.13389": {
+      "title": "Marigold-DC: Zero-Shot Monocular Depth Completion with Guided Diffusion",
+      "date": "2025-10-19",
+      "basis": "proceedings_publication",
+      "source": "https://api.crossref.org/works/10.1109/iccv51701.2025.00509"
+    },
+    "https://arxiv.org/abs/2210.09670": {
+      "title": "Hierarchical Normalization for Robust Monocular Depth Estimation",
+      "date": "2022",
+      "basis": "cited_year_fallback",
+      "source": "https://arxiv.org/abs/2210.09670",
+      "note": "Only the cited publication year is recorded; no day or month is inferred. Finer precision does not affect this entry's current category order."
+    },
+    "https://openaccess.thecvf.com/content_cvpr_2018/html/Li_MegaDepth_Learning_Single-View_CVPR_2018_paper.html": {
+      "title": "MegaDepth: Learning Single-View Depth Prediction from Internet Photos",
+      "date": "2018",
+      "basis": "cited_year_fallback",
+      "source": "https://openaccess.thecvf.com/content_cvpr_2018/html/Li_MegaDepth_Learning_Single-View_CVPR_2018_paper.html",
+      "note": "Only the cited publication year is recorded; no day or month is inferred. Finer precision does not affect this entry's current category order."
+    },
+    "https://arxiv.org/abs/2111.15669": {
+      "title": "360MonoDepth: High-Resolution 360° Monocular Depth Estimation",
+      "date": "2022",
+      "basis": "cited_year_fallback",
+      "source": "https://arxiv.org/abs/2111.15669",
+      "note": "Only the cited publication year is recorded; no day or month is inferred. Finer precision does not affect this entry's current category order."
+    },
+    "https://openaccess.thecvf.com/content_ECCVW_2018/papers/11131/Koch_Evaluation_of_CNN-based_Single-Image_Depth_Estimation_Methods_ECCVW_2018_paper.pdf": {
+      "title": "Evaluation of CNN-based Single-Image Depth Estimation Methods",
+      "date": "2018",
+      "basis": "cited_year_fallback",
+      "source": "https://openaccess.thecvf.com/content_ECCVW_2018/papers/11131/Koch_Evaluation_of_CNN-based_Single-Image_Depth_Estimation_Methods_ECCVW_2018_paper.pdf",
+      "note": "Only the cited publication year is recorded; no day or month is inferred. Finer precision does not affect this entry's current category order."
+    },
+    "https://openaccess.thecvf.com/content_cvpr_2016/papers/Gaidon_Virtual_Worlds_as_CVPR_2016_paper.pdf": {
+      "title": "Virtual Worlds as Proxy for Multi-Object Tracking Analysis",
+      "date": "2016",
+      "basis": "cited_year_fallback",
+      "source": "https://openaccess.thecvf.com/content_cvpr_2016/papers/Gaidon_Virtual_Worlds_as_CVPR_2016_paper.pdf",
+      "note": "Only the cited publication year is recorded; no day or month is inferred. Finer precision does not affect this entry's current category order."
+    },
+    "https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Ros_The_SYNTHIA_Dataset_CVPR_2016_paper.pdf": {
+      "title": "The SYNTHIA Dataset: A Large Collection of Synthetic Images for Semantic Segmentation of Urban Scenes",
+      "date": "2016",
+      "basis": "cited_year_fallback",
+      "source": "https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Ros_The_SYNTHIA_Dataset_CVPR_2016_paper.pdf",
+      "note": "Only the cited publication year is recorded; no day or month is inferred. Finer precision does not affect this entry's current category order."
+    },
+    "https://cs.nyu.edu/~fergus/datasets/indoor_seg_support.pdf": {
+      "title": "Indoor Segmentation and Support Inference from RGBD Images",
+      "date": "2012",
+      "basis": "cited_year_fallback",
+      "source": "https://cs.nyu.edu/~fergus/datasets/indoor_seg_support.pdf",
+      "note": "Only the cited publication year is recorded; no day or month is inferred. Finer precision does not affect this entry's current category order."
+    }
+  }
+}
